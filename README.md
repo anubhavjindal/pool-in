@@ -1,11 +1,15 @@
 # Pool-In
-This project helped us win 2 hackathons
+
+A one-stop Android app for college students — winner at two hackathons: **1st place, Google Firebase Appfest** (New Delhi) and **Rank 4, Nagarro Code-N-Counter** (Gurgaon).
 
 ## Overview
-This android application is one stop solution for a college student. 
-It enables the sharing of resources and also provides a platform for students (juniors or seniors) to interact. 
-The students can list their 'classifieds' to sell, donate or barter a resource like book, stationary etc. and can have discussions about various things.
 
-## Technologies used
-Android SDK v25, Firebase, Google Cloud Functions, Material Designing Libraries
+Pool-In enables sharing of resources and gives students (juniors and seniors) a platform to interact. Students can list classifieds to sell, donate, or barter resources like books and stationery, and join discussions.
 
+## Tech stack
+
+Android (SDK 25), Firebase, Google Cloud Functions, Material Design libraries.
+
+---
+
+Built by [Anubhav Jindal](https://anubhavjindal.com). More projects at [anubhavjindal.com](https://anubhavjindal.com).
